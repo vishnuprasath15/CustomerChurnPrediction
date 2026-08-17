@@ -1,0 +1,7 @@
+data/*.csv
+__pycache__/
+*.pyc
+webapp/db.sqlite3
+.venv/
+venv/
+.env
